@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8b0eaae8a7ab7bcc663bcf070bd47259",
+    "content-hash": "8d8f64ea8dee685dc45b0a7c7214d7de",
     "packages": [
         {
             "name": "composer/installers",
@@ -1706,15 +1706,15 @@
         },
         {
             "name": "wpackagist-plugin/post-types-order",
-            "version": "2.6.1",
+            "version": "2.6.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/post-types-order/",
-                "reference": "tags/2.6.1"
+                "reference": "tags/2.6.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/post-types-order.2.6.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/post-types-order.2.6.2.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
