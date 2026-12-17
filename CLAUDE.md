@@ -82,7 +82,7 @@ Both use `group/btn` named groups to avoid conflicts when nested inside other gr
 
 ## Gravity Forms
 
-Setup includes filters to: disable GF theme CSS, enable legacy markup, strip inline `<style>` blocks, and replace `<input>` submit with `<button>`. The GF block editor fix (`resources/js/admin/gf-block-fix.js`) re-registers the GF block with `apiVersion: 3` to keep the editor in iframe mode. Add project-specific GF style overrides in `theme.css` under the Gravity Forms section.
+Gravity Forms v3. Setup includes filters to: disable GF theme CSS, enable legacy markup, and strip inline `<style>` blocks. v3 renders submit buttons as `<button>` and registers its block with `apiVersion: 3` natively, so no overrides are needed for either — do **not** reintroduce a `gform_submit_button` filter that rebuilds the button, as it strips the `onclick`/`data-submission-type` attributes v3's submission JS relies on. Legacy markup is deprecated in v3 and will be removed in a future release. Add project-specific GF style overrides in `theme.css` under the Gravity Forms section.
 
 ## TinyMCE Style Formats
 

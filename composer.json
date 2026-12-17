@@ -64,7 +64,7 @@
     "wpackagist-plugin/wp-mail-smtp": "^4.10.5",
     "wpackagist-plugin/post-types-order": "^2.6.2",
     "wpackagist-plugin/duplicate-page": "^4.5.9",
-    "gravity/gravityforms": "^2.8",
+    "gravity/gravityforms": "^3.0",
     "giantpeach/wp-modern-images": "dev-main",
     "giantpeach/acf-relative-urls": "dev-main",
     "giantpeach/wp-sane-defaults": "dev-main"
