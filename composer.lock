@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6580b8c06f23b64956145c5f6fcf02d0",
+    "content-hash": "1d570386d8f1b1c05387d329da324449",
     "packages": [
         {
             "name": "composer/installers",
@@ -336,15 +336,16 @@
         },
         {
             "name": "gravity/gravityforms",
-            "version": "2.10.5",
+            "version": "3.3.0",
             "dist": {
                 "type": "zip",
-                "url": "https://composer.gravity.io/downloads/?plugin=gravityforms&version=2.10.5"
+                "url": "https://composer.gravity.io/downloads/?plugin=gravityforms&version=3.3.0"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
             },
-            "type": "wordpress-plugin"
+            "type": "wordpress-plugin",
+            "time": "2026-12-15T16:23:42+00:00"
         },
         {
             "name": "intervention/gif",
