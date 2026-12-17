@@ -90,13 +90,6 @@ add_filter('gform_get_form_filter', function ($formString) {
 });
 
 /**
- * Use <button> instead of <input> for Gravity Forms submit buttons.
- */
-add_filter('gform_submit_button', function ($button, $form) {
-    return '<button type="submit" class="gform_button button" id="gform_submit_button_' . $form['id'] . '">' . $form['button']['text'] . '</button>';
-}, 10, 2);
-
-/**
  * Populate ACF select fields named 'form' or 'newsletter_form' with Gravity Forms.
  */
 $populateGravityForms = function ($field) {
