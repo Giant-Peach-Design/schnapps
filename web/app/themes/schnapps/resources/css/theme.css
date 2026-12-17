@@ -204,3 +204,35 @@ a {
    Gravity Forms styles
    Add project-specific GF overrides below.
    ========================================================================== */
+
+/*
+ * Submit spinner (GF v3)
+ * GF appends <span class="gform-loader" aria-hidden="true"> inside the clicked
+ * button and sets aria-busy/aria-live on it. GF's own CSS is disabled, so the
+ * loader needs styling here or it's invisible. Uses currentColor so it follows
+ * the button's text colour, and the negative margin stops the button growing.
+ */
+.gform_wrapper .gform-loader {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-block: -0.25em;
+  margin-inline-start: 0.5em;
+  vertical-align: middle;
+  border: 2px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: gform-loader-spin 0.8s linear infinite;
+}
+
+@keyframes gform-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gform_wrapper .gform-loader {
+    animation-duration: 3s;
+  }
+}
