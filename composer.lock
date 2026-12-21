@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "6580b8c06f23b64956145c5f6fcf02d0",
+    "content-hash": "0b1ab5e79a0fd7e15a29c2afdeacd909",
     "packages": [
         {
             "name": "composer/installers",
@@ -150,7 +150,7 @@
         },
         {
             "name": "giantpeach/acf-relative-urls",
-            "version": "dev-main",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Giant-Peach-Design/acf-relative-urls.git",
@@ -166,7 +166,6 @@
                 "composer/installers": "^2.0",
                 "php": ">=8.1"
             },
-            "default-branch": true,
             "type": "wordpress-muplugin",
             "notification-url": "https://packagist.org/downloads/",
             "license": [
@@ -181,22 +180,22 @@
             "description": "Stores ACF link/URL fields as relative paths for environment portability",
             "support": {
                 "issues": "https://github.com/Giant-Peach-Design/acf-relative-urls/issues",
-                "source": "https://github.com/Giant-Peach-Design/acf-relative-urls/tree/main"
+                "source": "https://github.com/Giant-Peach-Design/acf-relative-urls/tree/v1.0.0"
             },
             "time": "2026-01-19T08:43:12+00:00"
         },
         {
             "name": "giantpeach/wp-modern-images",
-            "version": "dev-main",
+            "version": "v1.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Giant-Peach-Design/wp-modern-images.git",
-                "reference": "496c98744fb6efbefb8ce5d9d049a24afcac637d"
+                "reference": "4a6cfe2170df7a6277c1dddd9d2106063f0c6fd9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Giant-Peach-Design/wp-modern-images/zipball/496c98744fb6efbefb8ce5d9d049a24afcac637d",
-                "reference": "496c98744fb6efbefb8ce5d9d049a24afcac637d",
+                "url": "https://api.github.com/repos/Giant-Peach-Design/wp-modern-images/zipball/4a6cfe2170df7a6277c1dddd9d2106063f0c6fd9",
+                "reference": "4a6cfe2170df7a6277c1dddd9d2106063f0c6fd9",
                 "shasum": ""
             },
             "require": {
@@ -204,7 +203,6 @@
                 "league/glide": "^3.0",
                 "php": ">=7.4"
             },
-            "default-branch": true,
             "type": "wordpress-plugin",
             "extra": {
                 "installer-name": "wp-modern-images"
@@ -227,9 +225,9 @@
             "description": "Improved developer experience for working with WordPress media library images",
             "support": {
                 "issues": "https://github.com/Giant-Peach-Design/wp-modern-images/issues",
-                "source": "https://github.com/Giant-Peach-Design/wp-modern-images/tree/main"
+                "source": "https://github.com/Giant-Peach-Design/wp-modern-images/tree/v1.2.1"
             },
-            "time": "2025-11-27T11:24:38+00:00"
+            "time": "2026-12-02T14:49:24+00:00"
         },
         {
             "name": "giantpeach/wp-sane-defaults",
@@ -2891,8 +2889,6 @@
     "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {
-        "giantpeach/acf-relative-urls": 20,
-        "giantpeach/wp-modern-images": 20,
         "giantpeach/wp-sane-defaults": 20,
         "roave/security-advisories": 20
     },
