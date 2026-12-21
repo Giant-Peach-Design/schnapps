@@ -65,8 +65,8 @@
     "wpackagist-plugin/post-types-order": "^2.6.2",
     "wpackagist-plugin/duplicate-page": "^4.5.9",
     "gravity/gravityforms": "^2.8",
-    "giantpeach/wp-modern-images": "dev-main",
-    "giantpeach/acf-relative-urls": "dev-main",
+    "giantpeach/wp-modern-images": "^1.2",
+    "giantpeach/acf-relative-urls": "^1.0",
     "giantpeach/wp-sane-defaults": "dev-main"
   },
   "require-dev": {

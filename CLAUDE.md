@@ -72,6 +72,17 @@ Never use raw `<img>` tags for ACF/WordPress images. Always use the `@gpImage` B
 - `$options`: `['retina' => true, 'picture_class' => '', 'img_class' => '', 'alt' => '', 'loading' => 'lazy']` (all optional)
 - ACF image fields should use `return_format => 'array'` so `$image['id']` is available.
 
+**Hosting:** keep `giantpeach/wp-modern-images` on a tagged version (`^1.2`), never `dev-main`; older builds generated images inline and filled a server's disk. Before going live, add this to the site's nginx config, above `location ~ \.php$`, so nginx serves cached variants without PHP. Then run `wp modern-images warm` after the first crawl (`wp modern-images status` shows what's pending):
+
+```nginx
+location ~ ^/img/(?<mi_path>.+)$ {
+    access_log off;
+    add_header Cache-Control "public, max-age=31536000, immutable";
+    add_header X-Content-Type-Options "nosniff";
+    try_files /app/wp-modern-images-cache/$mi_path /index.php?$query_string;
+}
+```
+
 ## Button Components
 
 Two reusable button components are available:
