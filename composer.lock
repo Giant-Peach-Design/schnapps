@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0b1ab5e79a0fd7e15a29c2afdeacd909",
+    "content-hash": "6bfaf9087655ecd6b3a62ea17dd37c48",
     "packages": [
         {
             "name": "composer/installers",
@@ -1736,15 +1736,15 @@
         },
         {
             "name": "wpackagist-plugin/wp-mail-smtp",
-            "version": "4.10.5",
+            "version": "4.11.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-mail-smtp/",
-                "reference": "tags/4.10.5"
+                "reference": "tags/4.11.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.10.5.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.11.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
@@ -1754,15 +1754,15 @@
         },
         {
             "name": "wpackagist-plugin/wp-super-cache",
-            "version": "3.1.5",
+            "version": "3.1.7",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-super-cache/",
-                "reference": "tags/3.1.5"
+                "reference": "tags/3.1.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-super-cache.3.1.5.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-super-cache.3.1.7.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
